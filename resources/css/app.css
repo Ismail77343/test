@@ -1,0 +1,745 @@
+@import "tailwindcss";
+@source "../js";
+:root {
+    --ink: #102722;
+    --muted: #657671;
+    --border: #e0e8e4;
+    --mint: #e6f4ed;
+    background: #f5f7f6;
+    color: var(--ink);
+    font:
+        16px/1.6 "IBM Plex Sans Arabic",
+        sans-serif;
+}
+* {
+    box-sizing: border-box;
+}
+button,
+a,
+summary,
+.upload {
+    cursor: pointer;
+    transition:
+        background 0.15s,
+        color 0.15s,
+        box-shadow 0.15s;
+}
+button,
+aside a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    border-radius: 12px;
+    background: var(--green);
+    color: white;
+    padding: 12px 18px;
+    font-weight: 600;
+    line-height: 1.45;
+}
+button:hover {
+    filter: brightness(0.94);
+}
+button:disabled {
+    opacity: 0.55;
+}
+button svg,
+aside svg,
+small svg {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+}
+button.soft,
+.badge,
+.icon,
+.roles button span {
+    background: var(--mint);
+    color: var(--green);
+}
+button.danger,
+.blocked,
+.failed,
+.rejected,
+.refunded {
+    background: #fff0ee;
+    color: #bb493b;
+}
+button.back {
+    background: none;
+    color: var(--green);
+    padding: 6px 0;
+    width: fit-content;
+}
+a {
+    color: var(--green);
+    font-weight: 600;
+}
+a:hover {
+    text-decoration: underline;
+}
+h1,
+h2,
+h3,
+strong,
+b {
+    font-weight: 600;
+    line-height: 1.45;
+}
+h1 {
+    font-size: 34px;
+    font-weight: 700;
+}
+h2 {
+    font-size: 25px;
+}
+h3 {
+    font-size: 19px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+h3 + form,
+summary + * {
+    margin-top: 16px;
+}
+small,
+p {
+    color: var(--muted);
+}
+small,
+.row,
+.check,
+.logo,
+.between,
+header,
+nav,
+.eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+small {
+    font-size: 13px;
+    gap: 6px;
+    overflow-wrap: anywhere;
+}
+.between,
+header {
+    justify-content: space-between;
+}
+.wrap {
+    flex-wrap: wrap;
+}
+.grow {
+    flex: 1;
+}
+.stack {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+.narrow {
+    max-width: 810px;
+    margin: auto;
+}
+article,
+.entry,
+.link,
+.roles button,
+.box {
+    border: 1px solid var(--border);
+    border-radius: 19px;
+    padding: 23px;
+    background: white;
+    min-width: 0;
+}
+.box {
+    padding: 16px;
+    border-radius: 14px;
+}
+.selected {
+    background: #eff9f4;
+    border-color: var(--green);
+}
+.fields,
+.steps,
+.roles,
+.metrics {
+    display: grid;
+    gap: 15px;
+}
+.fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-weight: 500;
+    font-size: 14px;
+    min-width: 0;
+}
+input:not([type="checkbox"], [type="radio"], [type="file"]),
+select {
+    font: inherit;
+    font-weight: 400;
+    width: 100%;
+    background: white;
+    border: 1px solid #d6e1dd;
+    padding: 11px 14px;
+    border-radius: 10px;
+    outline: none;
+    min-width: 0;
+}
+input:focus,
+select:focus {
+    box-shadow: 0 0 0 3px #06775319;
+    border-color: var(--green);
+}
+input[type="checkbox"],
+input[type="radio"] {
+    accent-color: var(--green);
+    width: 18px;
+    height: 18px;
+}
+.check,
+.upload {
+    flex-direction: row;
+    align-items: center;
+    gap: 9px;
+}
+.upload {
+    border: 1px dashed #b1c8bf;
+    justify-content: center;
+    padding: 11px;
+    color: var(--green);
+    border-radius: 10px;
+}
+summary {
+    color: var(--green);
+    font-weight: 600;
+}
+.welcome {
+    width: min(1160px, 92%);
+    margin: auto;
+    padding-bottom: 60px;
+}
+header {
+    height: 86px;
+}
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+.logo span,
+.icon,
+.roles button span {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+}
+.logo span {
+    background: var(--green);
+    color: white;
+}
+.logo img {
+    height: 42px;
+    max-width: 98px;
+    object-fit: contain;
+}
+nav {
+    gap: 30px;
+    font-size: 14px;
+}
+nav a {
+    color: var(--ink);
+}
+.hero {
+    display: grid;
+    grid-template-columns: 1.27fr 1fr;
+    overflow: hidden;
+    border-radius: 30px;
+    background: white;
+    box-shadow: 0 14px 45px #14382c08;
+    border: 1px solid var(--border);
+}
+.intro,
+.feature {
+    background:
+        radial-gradient(ellipse at 20% 83%, #1a6351, transparent 68%), #0b2f29;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+.intro {
+    padding: 48px 50px 0;
+    min-height: 460px;
+}
+.intro h1 {
+    font-size: clamp(32px, 3.5vw, 51px);
+    margin: 12px 0 6px;
+    letter-spacing: -1.2px;
+}
+.intro p,
+.feature p,
+.feature small {
+    color: #c8e1d7;
+}
+.intro p {
+    font-size: 18px;
+}
+.eyebrow {
+    color: #e4f7ef;
+    font-size: 14px;
+}
+i {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #f8be4b;
+    box-shadow: 0 0 0 5px #ffbe461a;
+}
+.car {
+    width: 92%;
+    margin: 10px auto 0;
+    max-width: 520px;
+}
+.entry {
+    border: 0;
+    align-self: center;
+    padding: 36px 48px;
+}
+.entry .stack {
+    gap: 15px;
+}
+.entry p {
+    margin-top: -9px;
+    font-size: 15px;
+}
+.entry > small {
+    margin-top: 22px;
+    justify-content: center;
+}
+.tabs {
+    display: flex;
+    gap: 3px;
+    background: #f2f6f4;
+    border-radius: 13px;
+    padding: 5px;
+    margin-bottom: 24px;
+}
+.tabs button {
+    padding: 9px 4px;
+    font-size: 14px;
+    color: var(--muted);
+    flex: 1;
+    background: none;
+}
+.tabs .on {
+    background: white;
+    color: var(--green);
+    box-shadow: 0 2px 7px #09261a0a;
+}
+#roles,
+#how {
+    margin-top: 38px;
+}
+.roles,
+.steps {
+    margin-top: 20px;
+    grid-template-columns: repeat(4, 1fr);
+}
+.roles button {
+    display: flex;
+    justify-content: start;
+    color: var(--ink);
+    padding: 16px;
+    gap: 12px;
+}
+.roles button:hover,
+.link:hover {
+    filter: none;
+    border-color: #8dc2aa;
+    box-shadow: 0 4px 16px #0c312608;
+}
+.roles button > svg {
+    margin-inline-start: auto;
+    color: #80928c;
+}
+.steps {
+    grid-template-columns: repeat(3, 1fr);
+    margin-bottom: 18px;
+}
+.steps b {
+    color: var(--green);
+    margin-inline-end: 10px;
+}
+#how details {
+    padding: 14px;
+    border-bottom: 1px solid var(--border);
+}
+.shell {
+    display: grid;
+    grid-template-columns: 245px minmax(0, 1fr);
+    min-height: 100vh;
+}
+aside {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    background: #0c2823;
+    color: white;
+    padding: 25px 16px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: auto;
+}
+aside .logo {
+    padding: 0 10px 20px;
+}
+aside small {
+    color: #97bab0;
+    margin: 0 12px 10px;
+}
+aside button,
+aside a {
+    justify-content: start;
+    background: none;
+    color: #c3d8d2;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 12px 14px;
+}
+aside .active,
+aside button:hover,
+aside a:hover {
+    background: #1b5145;
+    color: white;
+    text-decoration: none;
+}
+aside button:last-child {
+    margin-top: auto;
+}
+main header {
+    background: white;
+    padding: 0 5%;
+    border-bottom: 1px solid var(--border);
+    height: 78px;
+}
+.avatar {
+    border-radius: 50%;
+    width: 43px;
+    height: 43px;
+}
+.content {
+    max-width: 1150px;
+    width: 90%;
+    margin: 28px auto 100px;
+}
+.feature {
+    border-radius: 22px;
+    padding: 32px 38px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.feature h1 {
+    margin: 9px 0;
+}
+.feature strong {
+    font-size: 30px;
+}
+.feature img {
+    width: 42%;
+}
+.feature .row {
+    margin-top: 22px;
+}
+.feature button {
+    background: #ffffff19;
+}
+.feature button:first-child {
+    background: #ffbf4f;
+    color: #172b24;
+}
+.metrics {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+.metrics strong {
+    display: block;
+    font-size: 25px;
+    margin-top: 8px;
+}
+.link {
+    color: var(--ink);
+    text-align: start;
+    padding: 16px 20px;
+    width: 100%;
+    font-weight: 400;
+}
+.link small {
+    margin-top: 5px;
+}
+.badge {
+    display: inline-block;
+    font-size: 12px;
+    border-radius: 20px;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+.search,
+.pending,
+.paid,
+.open {
+    background: #fff3d8;
+    color: #906220;
+}
+.cancelled,
+.lost,
+.void {
+    background: #eee;
+    color: #657671;
+}
+.pin,
+.toast {
+    background: #12372e;
+    color: white;
+    border-radius: 14px;
+    padding: 16px;
+    text-align: center;
+}
+.pin strong {
+    display: block;
+    font-size: 32px;
+    letter-spacing: 7px;
+}
+.toast {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 30;
+    max-width: 94%;
+    box-shadow: 0 8px 26px #0002;
+}
+.empty {
+    padding: 50px;
+    text-align: center;
+    color: var(--muted);
+}
+.center {
+    align-items: center;
+}
+.thumb {
+    width: 100px;
+    border-radius: 14px;
+}
+.line {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 12px;
+}
+.chart {
+    display: flex;
+    gap: 14px;
+    align-items: end;
+    margin-top: 12px;
+}
+.chart div {
+    flex: 1;
+    text-align: center;
+}
+.chart small {
+    justify-content: center;
+}
+.chart span,
+progress {
+    display: block;
+    width: 100%;
+    margin: 6px auto;
+    background: var(--green);
+    border-radius: 6px;
+    accent-color: var(--green);
+}
+.chart div:last-child span {
+    background: #f8b748;
+}
+.mobile {
+    display: none;
+}
+@media (max-width: 950px) {
+    .roles {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .entry,
+    .intro {
+        padding: 28px;
+    }
+    .intro {
+        min-height: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .shell {
+        display: block;
+    }
+    .mobile {
+        display: flex;
+    }
+    aside {
+        display: none;
+        position: fixed;
+        z-index: 10;
+        width: 260px;
+    }
+    aside.open {
+        display: flex;
+    }
+    .shade {
+        position: fixed;
+        inset: 0;
+        background: #0006;
+        z-index: 9;
+    }
+}
+@media (max-width: 730px) {
+    .hero,
+    .steps {
+        grid-template-columns: 1fr;
+    }
+    .welcome {
+        width: 93%;
+    }
+    header {
+        height: 70px;
+    }
+    nav {
+        gap: 6px;
+    }
+    nav button {
+        padding: 9px;
+        font-size: 12px;
+    }
+    nav a,
+    .feature img,
+    main header b {
+        display: none;
+    }
+    .intro {
+        padding: 24px 22px 4px;
+    }
+    .intro p {
+        font-size: 14px;
+    }
+    .car {
+        width: 75%;
+        max-width: 260px;
+    }
+    .roles {
+        grid-template-columns: 1fr 1fr;
+        gap: 9px;
+    }
+    .roles button {
+        padding: 12px 8px;
+        font-size: 13px;
+        gap: 6px;
+    }
+    .roles button span,
+    .icon {
+        width: 34px;
+        height: 34px;
+        border-radius: 10px;
+    }
+    .roles button > svg {
+        display: none;
+    }
+    .metrics {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 9px;
+    }
+    .metrics strong {
+        font-size: 20px;
+    }
+    .entry,
+    article,
+    .feature {
+        padding: 18px;
+    }
+    .content {
+        width: 94%;
+        margin-top: 17px;
+    }
+    h1 {
+        font-size: 26px;
+    }
+    h2 {
+        font-size: 21px;
+    }
+    h3 {
+        font-size: 17px;
+    }
+    .stack {
+        gap: 13px;
+    }
+    .row,
+    .between,
+    .fields {
+        gap: 8px;
+    }
+    .link {
+        font-size: 14px;
+        padding: 14px 10px;
+    }
+    .link small {
+        font-size: 11px;
+    }
+    .badge {
+        font-size: 11px;
+        padding: 4px 7px;
+    }
+    .link > svg {
+        display: none;
+    }
+    .chart {
+        gap: 6px;
+    }
+    button {
+        font-size: 14px;
+        padding: 11px 13px;
+    }
+    .toast {
+        width: max-content;
+    }
+    .line {
+        flex-wrap: wrap;
+    }
+    .line small {
+        max-width: 210px;
+    }
+    .feature .row {
+        margin-top: 16px;
+    }
+    .feature button {
+        padding: 10px;
+    }
+    .fields label {
+        font-size: 13px;
+    }
+    .logo {
+        font-size: 23px;
+    }
+    .logo span {
+        width: 38px;
+        height: 38px;
+    }
+    .chart small {
+        font-size: 11px;
+    }
+}

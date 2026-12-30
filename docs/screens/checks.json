@@ -1,0 +1,1885 @@
+{
+  "report": [
+    [
+      "roles-dashboard-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "roles-dashboard-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "roles-dashboard-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "roles-dashboard-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "roles-dashboard-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-dashboard-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-dashboard-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-dashboard-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-dashboard-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-dashboard-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-new-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-new-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-new-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-new-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-new-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-qr-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-qr-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-qr-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-qr-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-qr-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-referrals-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-referrals-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-referrals-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-referrals-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-referrals-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-orders-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-orders-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-orders-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-orders-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-orders-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-money-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-money-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-money-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-money-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-money-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-account-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-account-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-account-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-account-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-account-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-offers-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-offers-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-offers-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-offers-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-offers-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-returns-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-returns-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-returns-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-returns-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "workshop-returns-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-dashboard-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-dashboard-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-dashboard-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-dashboard-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-dashboard-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-orders-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-orders-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-orders-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-orders-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-orders-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-offers-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-offers-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-offers-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-offers-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-offers-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-sales-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-sales-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-sales-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-sales-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-sales-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-returns-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-returns-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-returns-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-returns-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-returns-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-new-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-new-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-new-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-new-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-new-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-account-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-account-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-account-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-account-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "customer-account-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-dashboard-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-dashboard-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-dashboard-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-dashboard-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-dashboard-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-orders-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-orders-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-orders-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-orders-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-orders-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-sales-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-sales-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-sales-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-sales-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-sales-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-offers-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-offers-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-offers-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-offers-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-offers-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-money-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-money-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-money-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-money-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop-money-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "warehouse-dashboard-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "warehouse-dashboard-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "warehouse-dashboard-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "warehouse-dashboard-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "warehouse-dashboard-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "individual-dashboard-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "individual-dashboard-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "individual-dashboard-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "individual-dashboard-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "individual-dashboard-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop2-dashboard-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop2-dashboard-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop2-dashboard-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop2-dashboard-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "shop2-dashboard-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "wholesale-dashboard-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "wholesale-dashboard-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "wholesale-dashboard-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "wholesale-dashboard-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "wholesale-dashboard-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "salvage-dashboard-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "salvage-dashboard-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "salvage-dashboard-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "salvage-dashboard-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "salvage-dashboard-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "operations-dashboard-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "operations-dashboard-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "operations-dashboard-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "operations-dashboard-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "operations-dashboard-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "field-dashboard-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "field-dashboard-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "field-dashboard-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "field-dashboard-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "field-dashboard-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "finance-dashboard-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "finance-dashboard-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "finance-dashboard-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "finance-dashboard-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "finance-dashboard-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "finance-money-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "finance-money-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "finance-money-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "finance-money-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "finance-money-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "pricing-dashboard-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "pricing-dashboard-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "pricing-dashboard-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "pricing-dashboard-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "pricing-dashboard-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "pricing-orders-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "pricing-orders-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "pricing-orders-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "pricing-orders-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "pricing-orders-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "pricing-offers-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "pricing-offers-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "pricing-offers-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "pricing-offers-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "pricing-offers-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-dashboard-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-dashboard-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-dashboard-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-dashboard-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-dashboard-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-money-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-money-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-money-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-money-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-money-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-desk-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-desk-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-desk-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-desk-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-desk-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-identity-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-identity-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-identity-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-identity-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-identity-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-banners-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-banners-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-banners-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-banners-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-banners-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-people-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-people-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-people-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-people-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-people-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-reports-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-reports-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-reports-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-reports-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-reports-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-roles-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-roles-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-roles-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-roles-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-roles-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-catalog-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-catalog-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-catalog-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-catalog-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-catalog-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-audit-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-audit-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-audit-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-audit-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-audit-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-branches-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-branches-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-branches-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-branches-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-branches-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-qr-360",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-qr-390",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-qr-768",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-qr-1366",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ],
+    [
+      "admin-settings-qr-1920",
+      {
+        "overflow": 0,
+        "visible": true,
+        "badImages": 0
+      }
+    ]
+  ],
+  "errors": []
+}
